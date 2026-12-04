@@ -1,0 +1,219 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Student Profile</title> 
+<style> 
+body { 
+font-family: Arial, sans-serif; 
+color: darkblue; 
+background-color: whitesmoke; 
+} 
+h1 { 
+text-align: left; 
+color: navy; 
+} 
+p { 
+color: gray; 
+} 
+.info { 
+color: green; 
+} 
+#name { 
+color: red; 
+} 
+input[type="text"] { 
+background-color: lightyellow; 
+} 
+a[href^="https"] { 
+color: purple; 
+} 
+p.info { 
+font-weight: bold; 
+}
+div p { 
+font-style: italic; 
+} 
+ul li.skill { 
+color: orange; 
+} 
+.profile { 
+border: 2px solid navy; 
+padding: 20px; 
+width: 450px; 
+margin: auto; 
+background-color: white; 
+border-radius: 10px; 
+} 
+h2 { 
+color: darkgreen; 
+border-bottom: 2px solid lightblue; padding-bottom: 5px; 
+} 
+h3 { 
+color: darkred; 
+} 
+img { 
+width: 120px; 
+height: 120px; 
+border-radius: 50%; 
+display: block; 
+margin: auto; 
+border: 3px solid navy; 
+} 
+input, textarea { 
+padding: 7px; 
+margin: 5px 0; 
+border: 1px solid gray; 
+border-radius: 5px; 
+} 
+.section { 
+margin-top: 20px; 
+} 
+.highlight { 
+color: blue; 
+font-weight: bold; 
+} 
+button { 
+background-color: navy; 
+color: white; 
+padding: 10px 20px; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+}
+button:hover { 
+background-color: green; 
+} 
+footer { 
+text-align: center; 
+color: gray; 
+margin-top: 20px; 
+} 
+</style> 
+</head> 
+<body> 
+<h1>Student Profile</h1> 
+<!-- Student Photo --> 
+<h2 style="text-align:left;"> 
+Personal Information 
+</h2> 
+<p id="name" class="info"> 
+Name:Mannat 
+</p> 
+<p class="info">Course: B.Tech CSE</p> <p>Roll No: 2610990229</p> 
+<p>Gender:Female</p> 
+<p>Date of Birth: 10 Feburary, 2009</p> <p>City:Ambala</p> 
+<p>Nationality: Indian</p> 
+<!-- Contact Details --> 
+<div class="section"> 
+<h2>Contact Information</h2> 
+<p>Email: 
+mannat.0229becse26@chitkara.edu.in</p> <p>Address:Ambala City, sector-10 </p> 
+<p> 
+<a href="https://www.chitkara.edu.in"> College Website 
+</a> 
+</p> 
+</div> 
+<!-- Academic Details --> 
+<div class="section"> 
+<h2>Academic Details</h2> 
+<p>University: Chitkara University</p> <p>Department: Computer Science</p> <p>Semester: 1st Semester</p> 
+<p>CGPA: 8.5</p> 
+<p>12th Percentage: 80%</p> 
+<p>10th Percentage: 94%</p> 
+</div>
+<!-- Skills --> 
+<div class="section"> 
+<h2>Technical Skills</h2> 
+<ul> 
+<li class="skill">HTML</li> 
+<li class="skill">CSS</li> 
+<li class="skill">JavaScript</li> 
+<li class="skill">Python</li> 
+<li class="skill">C Programming</li> <li class="skill">Java</li> 
+</ul> 
+</div> 
+<!-- Soft Skills --> 
+<div class="section"> 
+<h2>Soft Skills</h2> 
+<ul> 
+<li>Communication</li> 
+<li>Teamwork</li> 
+<li>Problem Solving</li> 
+<li>Leadership</li> 
+<li>Time Management</li> 
+</ul> 
+</div> 
+<!-- Hobbies --> 
+<div class="section"> 
+<h2>Hobbies and Interests</h2> 
+<ul> 
+<li>Reading Books</li> 
+<li>Playing Cricket</li> 
+<li>Listening to Music</li> 
+<li>Travelling</li> 
+<li>Learning New Technologies</li> </ul> 
+</div> 
+<!-- Achievements --> 
+<div class="section"> 
+<h2>Achievements</h2> 
+<ul> 
+<li>Participated in Coding Competition</li> <li>Completed HTML and CSS Course</li> <li>Won School-Level Quiz Competition</li> 
+<li>Participated in Technical Events</li> </ul> 
+</div> 
+<!-- Projects --> 
+<div class="section"> 
+<h2>Projects</h2> 
+<h3>1. Student Management System</h3> <p> 
+Created a basic student management system using HTML, CSS and Python. 
+</p>
+<h3>2. Personal Portfolio Website</h3> 
+<p> 
+Designed a personal portfolio website 
+using HTML and CSS. 
+</p> 
+</div> 
+<!-- Career Objective --> 
+<div class="section"> 
+<h2>Career Objective</h2> 
+<p> 
+To become a successful software developer 
+by improving my programming skills, 
+learning new technologies and working 
+on innovative projects. 
+</p> 
+</div> 
+<!-- Hobby Input --> 
+<div class="section"> 
+<h2>Additional Information</h2> 
+<label for="hobby">Enter Your Hobby:</label> 
+<br> 
+<input type="text" id="hobby" 
+placeholder="Enter your hobby"> 
+<br><br> 
+<label for="about">About Yourself:</label> 
+<br> 
+<textarea id="about" rows="4" 
+placeholder="Write something about yourself"></textarea> <br><br> 
+<button type="button">Submit</button> 
+</div> 
+<!-- Social Links --> 
+<div class="section"> 
+<h2>Social Profiles</h2> 
+<p> 
+<a href="https://www.linkedin.com"> 
+LinkedIn Profile 
+</a> 
+</p> 
+<p> 
+<a href="https://github.com"> 
+GitHub Profile 
+</a> 
+</p> 
+</div> 
+<footer> 
+<p>© 2026Mannat| Student Profile</p> 
+</footer> 
+</div>
+
+</body> 
+</html> 

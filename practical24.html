@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College Website</title>
+
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: #123456;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .home {
+            background-color: #dceeff;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .home h1 {
+            color: #123456;
+            font-size: 40px;
+        }
+
+        .section {
+            padding: 50px 20px;
+        }
+
+        .card {
+            margin-bottom: 20px;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+
+        .register {
+            background-color: #e8f2ff;
+        }
+
+        footer {
+            background-color: #123456;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        button {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">ABC College</a>
+
+            <button class="navbar-toggler bg-light" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="home" id="home">
+
+        <h1>Welcome to ABC College</h1>
+
+        <p class="lead">
+            Learn Today, Lead Tomorrow!
+        </p>
+
+        <a href="#courses" class="btn btn-primary">
+            Explore Courses
+        </a>
+
+    </section>
+
+
+    <section class="section container" id="about">
+
+        <h2 class="text-center mb-4">About Our College</h2>
+
+        <p class="text-center">
+            College provides quality education and
+            helps students develop knowledge, skills and confidence.
+            Our goal is to prepare students for a successful future.
+        </p>
+
+    </section>
+
+
+    <section class="section container" id="courses">
+
+        <h2 class="text-center mb-4">Courses</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title">BCA</h4>
+
+                        <p class="card-text">
+                            Bachelor of Computer Applications.
+                            Learn programming and computer technology.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Learn More
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title">BBA</h4>
+
+                        <p class="card-text">
+                            Bachelor of Business Administration.
+                            Learn management and business skills.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Learn More
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-sm-6">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title">B.Com</h4>
+
+                        <p class="card-text">
+                            Bachelor of Commerce.
+                            Learn accounting, finance and business.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Learn More
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section register" id="register">
+
+        <div class="container">
+
+            <h2 class="text-center mb-4">Student Registration</h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-6">
+
+                    <form onsubmit="registerStudent(event)">
+
+                        <div class="mb-3">
+
+                            <label class="form-label">Student Name</label>
+
+                            <input type="text" class="form-control"
+                                placeholder="Enter your name" required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">Email Address</label>
+
+                            <input type="email" class="form-control"
+                                placeholder="Enter your email" required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">Phone Number</label>
+
+                            <input type="tel" class="form-control"
+                                placeholder="7082456780" required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">Select Course</label>
+
+                            <select class="form-select" required>
+
+                                <option value="">Choose Course</option>
+                                <option>BCA</option>
+                                <option>BBA</option>
+                                <option>B.Com</option>
+                                <option>Btech</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <button type="submit" class="btn btn-success w-100">
+                            Submit Registration
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section container text-center" id="contact">
+
+        <h2 class="mb-4">Contact Us</h2>
+
+        <p>Email: mannat10@gmail.com</p>
+
+        <p>Phone: 9876543210</p>
+
+        <p>Address: Punjab, India</p>
+
+    </section>
+
+
+    <footer>
+
+        <p>© 2026 Mannat College. All Rights Reserved.</p>
+
+        <p>Designed by Mannat</p>
+
+    </footer>
+
+</body>
+</html>

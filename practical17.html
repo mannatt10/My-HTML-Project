@@ -1,0 +1,91 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>CSS Animations</title> 
+<style> 
+body { 
+font-family: Arial, sans-serif; 
+background-color: #f4f4f4; 
+margin: 20px; 
+} 
+h2 { 
+color: navy; 
+} 
+.images img { 
+width: 150px; 
+height: 150px; 
+background-color: lightblue; 
+transition: transform 0.5s;
+} 
+.images img:hover { 
+transform: scale(1.3) rotate(10deg); 
+} 
+.btn { 
+background-color: navy; 
+color: white; 
+padding: 12px 25px; 
+border: none; 
+border-radius: 5px; 
+transition: background-color 0.4s, transform 0.3s; } 
+.btn:hover { 
+background-color: darkgreen; 
+transform: translateY(-5px); 
+} 
+.card { 
+background-color: white; 
+width: 200px; 
+padding: 20px; 
+border: 2px solid navy; 
+transition: transform 0.4s, box-shadow 0.4s; } 
+.card:hover { 
+transform: skew(5deg) scale(1.1); 
+box-shadow: 10px 10px 15px gray; 
+} 
+.ball { 
+width: 60px; 
+height: 60px; 
+background-color: red; 
+border-radius: 50%; 
+animation: move 3s infinite alternate; } 
+@keyframes move { 
+0% { 
+transform: translateX(0); 
+background-color: red; 
+} 
+50% { 
+transform: translateX(200px) scale(1.5); background-color: orange; 
+} 
+100% { 
+transform: translateX(400px) rotate(360deg); background-color: green; 
+} 
+} 
+.box { 
+width: 80px; 
+height: 80px; 
+background-color: purple; 
+animation: spin 2s linear infinite; 
+} 
+@keyframes spin { 
+from {
+transform: rotate(0deg); 
+} 
+to { 
+transform: rotate(360deg); 
+} 
+} 
+</style> 
+</head> 
+<body> 
+<h1>Transforms, Transitions and Animations</h1> 
+<h2>1. Image (hover to scale and rotate)</h2> <div class="images"> 
+<img src="" alt="Sample image"> 
+</div> 
+<h2>2. Button (hover to change color and move)</h2> <button class="btn">Click Me</button> 
+<h2>3. Card (hover to skew and add shadow)</h2> <div class="card"> 
+<h3>Student Card</h3> 
+<p>Hover over this card.</p> 
+</div> 
+<h2>4. Keyframe animation (moving ball)</h2> <div class="ball"></div> 
+<h2>5. Keyframe animation (spinning box)</h2> <div class="box"></div> 
+</body> 
+</html>

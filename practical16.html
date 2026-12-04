@@ -1,0 +1,84 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Pseudo Demo</title> 
+<style> 
+body { 
+font-family: Arial, sans-serif; 
+margin: 20px; 
+} 
+a:link { 
+color: blue; 
+} 
+a:visited { 
+color: purple; 
+} 
+a:hover { 
+color: red; 
+text-decoration: underline; 
+} 
+a:active { 
+color: orange;
+} 
+input:focus { 
+background-color: lightyellow; 
+border: 2px solid green; 
+} 
+button:hover { 
+background-color: darkgreen; 
+color: white; 
+} 
+li:first-child { 
+color: red; 
+} 
+li:last-child { 
+color: blue; 
+} 
+li:nth-child(even) { 
+background-color: lightgray; 
+} 
+.quote::before { 
+content: "“"; 
+font-size: 30px; 
+color: green; 
+} 
+.quote::after { 
+content: "”"; 
+font-size: 30px; 
+color: green; 
+} 
+.required::after { 
+content: " *"; 
+color: red; 
+} 
+h2::before { 
+content: "★ "; 
+color: gold; 
+} 
+p::first-letter { 
+font-size: 30px; 
+color: darkblue; 
+} 
+p::first-line { 
+font-weight: bold; 
+} 
+</style> 
+</head> 
+<body> 
+<h1>Pseudo-classes and Pseudo-elements</h1> 
+<h2>Pseudo-classes</h2> 
+<p><a href="https://www.google.com">Hover over this link</a></p>
+<label for="user" class="required">Username</label> 
+<input type="text" id="user"> 
+<button>Hover me</button> 
+<ul> 
+<li>First item</li> 
+<li>Second item</li> 
+<li>Third item</li> 
+<li>Fourth item</li> 
+</ul> 
+<h2>Pseudo-elements</h2> 
+<p class="quote">Practice makes a man perfect.</p> 
+<p>This paragraph shows first-letter and first-line styling with pseudo-elements.</p> 
+</body> 
+</html>
